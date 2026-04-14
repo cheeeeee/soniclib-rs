@@ -1,0 +1,6 @@
+[workspace]
+members = [
+    "soniclib-sys",
+    "soniclib"
+]
+resolver = "2"

@@ -1,0 +1,8 @@
+[package]
+name = "soniclib"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+soniclib-sys = { path = "../soniclib-sys" }
+embedded-hal = "1.0"
